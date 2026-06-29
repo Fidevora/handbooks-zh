@@ -11,6 +11,7 @@
 | **Claude** | [基础卷](./claude/Claude使用手册.md) | [进阶卷](./claude/Claude使用手册·进阶卷.md) | 对话、Projects、Artifacts；Messages API、思考、Agent 开发 |
 | **Gemini** | [基础卷](./gemini/Gemini使用手册.md) | [进阶卷](./gemini/Gemini使用手册·进阶卷.md) | 对话、Gems、Workspace；Interactions API、Vertex、开发 |
 | **Cursor** | [基础卷](./cursor/Cursor使用手册.md) | [进阶卷](./cursor/Cursor使用手册·进阶卷.md) | Tab/⌘K/Agent；Rules/Skills、MCP、Cloud Agents、CLI |
+| **Claude Code** | [基础卷](./claude-code/Claude-Code使用手册.md) | [进阶卷](./claude-code/Claude-Code使用手册·进阶卷.md) | 智能体 CLI：Plan/权限、CLAUDE.md、Skills/Hooks/MCP、Agent SDK |
 
 ## ✨ 特点
 
